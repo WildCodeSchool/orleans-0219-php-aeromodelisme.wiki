@@ -1,5 +1,5 @@
-# Nom de la base de données : RCMCO
-## Table user:
+Nom de la base de données : RCMCO
+Table user:
 CREATE TABLE `RCMCO`.`user` (
   `id` INT NOT NULL,
   `login` VARCHAR(100) NULL,
