@@ -2,10 +2,11 @@ Nom de la base de données : RCMCO
 
 ***
 
-Table user:
-CREATE TABLE `RCMCO`.`user` (
+Table évènement:
+CREATE TABLE `RCMCO`.`events` (
   `id` INT NOT NULL,
-  `login` VARCHAR(100) NULL,
-  `password` VARCHAR(100) NULL,
-  `email` VARCHAR(100) NULL,
+  `title` VARCHAR(100) NOT NULL,
+  `description` TEXT NOT NULL,
+  `event_date` DATE NOT NULL,
+  `picture` VARCHAR(255) NOT NULL,
   PRIMARY KEY (`id`));
