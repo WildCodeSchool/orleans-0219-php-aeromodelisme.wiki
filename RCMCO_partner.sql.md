@@ -11,3 +11,5 @@ INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo FFAM', 'logo-FFAM.
 INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo cnds', 'logo_cnds.jpg');
 INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo aderanet', 'Aderanet.gif');
 INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo guns and wilder', 'logo_gunsAndwilder.jpg');
+INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo wild code school', 'logoWildCodeSchool.png');
+
