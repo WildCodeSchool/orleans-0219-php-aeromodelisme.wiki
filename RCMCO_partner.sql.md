@@ -2,8 +2,7 @@ CREATE TABLE `RCMCO`.`partner` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(45) NOT NULL,
   `image` VARCHAR(255) NOT NULL,
-
-  PRIMARY KEY (`id`));
+   PRIMARY KEY (`id`));
 
 INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo saint jean de la ruelle', 'st_jean_ruelle.jpg');
 INSERT INTO `RCMCO`.`partner` (`name`, `image`) VALUES ('logo centre val de loire', 'centre-val-de-loire.png');
