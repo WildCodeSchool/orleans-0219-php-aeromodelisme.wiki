@@ -2,7 +2,6 @@ CREATE TABLE `RCMCO`.`partner` (
   `id` INT NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(45) NOT NULL,
   `image` VARCHAR(255) NOT NULL,
-  `url` VARCHAR(255) NOT NULL,
 
   PRIMARY KEY (`id`));
 
